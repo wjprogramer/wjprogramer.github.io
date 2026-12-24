@@ -4,26 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Fulgens 隱私權政策 · Privacy Policy</title>
-<style>
-  :root { --bg: #ffffff; --fg: #1f2328; --muted: #59636e; --line: #d1d9e0; --accent: #0969da; }
-  @media (prefers-color-scheme: dark) { :root { --bg: #0d1117; --fg: #e6edf3; --muted: #9198a1; --line: #3d444d; --accent: #4493f8; } }
-  * { box-sizing: border-box; }
-  body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.7 -apple-system, "PingFang TC", "Noto Sans TC", "Segoe UI", system-ui, sans-serif; }
-  main { max-width: 760px; margin: 0 auto; padding: 32px 16px 64px; }
-  h1 { font-size: 26px; margin: 0 0 4px; }
-  h2 { font-size: 20px; margin: 36px 0 8px; padding-top: 8px; border-top: 1px solid var(--line); }
-  h3 { font-size: 16px; margin: 20px 0 4px; }
-  p, li { margin: 6px 0; }
-  .meta { color: var(--muted); font-size: 14px; }
-  nav a, a { color: var(--accent); }
-  table { border-collapse: collapse; width: 100%; font-size: 14px; margin: 8px 0; }
-  th, td { border: 1px solid var(--line); padding: 6px 8px; text-align: left; vertical-align: top; }
-</style>
+<link rel="stylesheet" href="page.css">
+<script src="page.js"></script>
 </head>
 <body>
 <main>
+<nav class="lang-switch" aria-label="語言 Language"><a href="?lang=zh" data-lang="zh" lang="zh-Hant">中文</a><a href="?lang=en" data-lang="en" lang="en">English</a></nav>
+<section lang="zh-Hant">
 <h1>Fulgens 隱私權政策</h1>
-<p class="meta">生效日期：2026 年 12 月 23 日 · <a href="#en">English version below</a></p>
+<p class="meta">生效日期：2026 年 12 月 23 日<span class="no-js"> · <a href="#en">English version below</a></span></p>
 
 <p>本政策適用於 Fulgens 推出的以下 App（Android、iOS、macOS 版本）：音叉（Tuning Fork）、節拍器（Metronome）、簡譜（Numbered Notation）、練唱錄音（Sing Practice）。Fulgens 是個人開發者吳偉傑經營的品牌；本政策所稱「我們」即指吳偉傑，是下述個人資料的蒐集者。以下說明這些 App 收集哪些資料、用途、與誰共用，以及你如何刪除資料。</p>
 
@@ -70,7 +59,7 @@
 
 <h2>9. 保存與刪除</h2>
 <ul>
-<li>帳號、購買紀錄與同步的資料保存到你刪除帳號為止，刪除帳號時一起從雲端刪除，這台裝置上同步的資料也會移除。你可以在 App 的「帳號 → 帳號資訊 → 刪除帳號」刪除，或寫信給我們。說明見 <a href="delete-account.html">刪除帳號與資料</a>。</li>
+<li>帳號、購買紀錄與同步的資料保存到你刪除帳號為止，刪除帳號時一起從雲端刪除，這台裝置上同步的資料也會移除。你可以在 App 的「帳號 → 帳號資訊 → 刪除帳號」刪除，或寫信給我們。說明見 <a href="delete-account.html" data-page="delete-account.html">刪除帳號與資料</a>。</li>
 <li>練唱錄音放在你 Google 雲端硬碟的錄音檔屬於你的 Google 帳號，關閉同步或刪除帳號都不會刪除它們，你可以到 Google 雲端硬碟自行刪除。</li>
 <li>意見回饋保留到你在「我的回饋」刪除為止，刪除後 180 天內永久清除。刪除帳號時，你登入後送出的回饋會連同截圖一起刪除。沒有登入時送出的回饋沒有連到你的帳號，不會跟著刪除，要在送出的那台裝置的「我的回饋」刪除；已經移除 App 或換了裝置的話，可以寫信給我們（寫明 App 名稱、大約的送出時間與內容），我們會替你刪除。</li>
 <li>為了在系統故障時復原資料，雲端資料有備份。刪除帳號或資料後，它們可能還留在備份中最長約 12 週，之後隨備份輪替自動清除；備份只用於系統故障時的復原。</li>
@@ -97,7 +86,10 @@
 <h2>13. 政策變更與聯絡我們</h2>
 <p>政策有變更時會更新本頁並修改生效日期；重大變更會在 App 內提示。有任何問題請寫信到 <a href="mailto:wj.programer@gmail.com">wj.programer@gmail.com</a>。</p>
 
-<h1 id="en" style="margin-top:56px">Fulgens Privacy Policy</h1>
+</section>
+
+<section lang="en">
+<h1 id="en">Fulgens Privacy Policy</h1>
 <p class="meta">Effective date: December 23, 2026</p>
 
 <p>This policy applies to the following apps by Fulgens (Android, iOS and macOS): Tuning Fork, Metronome, Numbered Notation and Sing Practice. Fulgens is the brand of Wei Jie Wu (吳偉傑), an individual developer in Taiwan. In this policy, "we" means Wei Jie Wu, who collects and is responsible for the personal data described below. It explains what data these apps collect, why, who it is shared with, and how you can delete it.</p>
@@ -145,7 +137,7 @@
 
 <h2>9. Retention and deletion</h2>
 <ul>
-<li>Your account, purchase records and synced data are kept until you delete your account, and are deleted from the cloud together with it; synced data on this device is removed as well. You can delete it in the app under Account → Account info → Delete account, or by emailing us. See <a href="delete-account.html#en">Delete your account and data</a>.</li>
+<li>Your account, purchase records and synced data are kept until you delete your account, and are deleted from the cloud together with it; synced data on this device is removed as well. You can delete it in the app under Account → Account info → Delete account, or by emailing us. See <a href="delete-account.html#en" data-page="delete-account.html">Delete your account and data</a>.</li>
 <li>Sing Practice audio files in your Google Drive belong to your Google account. Turning off sync or deleting your account does not delete them; you can delete them yourself in Google Drive.</li>
 <li>Feedback is kept until you delete it under My feedback, and is permanently removed within 180 days after that. When you delete your account, the feedback you sent while signed in is deleted with it, including its screenshots. Feedback you sent without signing in is not linked to your account and is not deleted with it: delete it under My feedback on the device that sent it. If you have uninstalled the app or changed devices, email us with the app name and roughly when and what you sent, and we will delete it for you.</li>
 <li>To recover from system failures, our cloud data is backed up. After you delete your account or data, it may remain in backups for up to about 12 weeks, after which it is removed automatically as backups rotate. Backups are used only to recover from system failures.</li>
@@ -171,6 +163,7 @@
 
 <h2>13. Changes and contact</h2>
 <p>If this policy changes, we will update this page and its effective date, and we will show a notice in the apps for significant changes. If you have any questions, email <a href="mailto:wj.programer@gmail.com">wj.programer@gmail.com</a>.</p>
+</section>
 </main>
 </body>
 </html>
