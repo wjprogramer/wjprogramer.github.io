@@ -21,7 +21,7 @@
 <p>練唱錄音需要麥克風權限：只有在你按下錄音、開啟監聽或錄音預覽時才會使用麥克風，錄下的聲音存在你的裝置上；只有你開啟雲端同步時，才會上傳到你自己的 Google 雲端硬碟。</p>
 
 <h2>2. 帳號（選用）</h2>
-<p>登入不是必要的：不登入也能使用 App，只是不能使用雲端同步，也不能靠帳號在其他裝置取回 Pro。你可以選擇用 Google 或 Apple 帳號登入（透過 Google Firebase Authentication），我們會取得你的 email、名稱與帳號 ID，用來把你購買的 Pro 綁定到帳號、提供雲端同步、回覆你送出的意見回饋，以及在你要求刪除帳號或查詢資料時確認是你本人。登入時 Firebase Authentication 也會記錄 IP 位址並保存數週，用來防止濫用。</p>
+<p>登入不是必要的：不登入也能使用 App，只是不能使用雲端同步，也不能靠登入帳號在另一個平台使用 Pro（同一個商店帳號仍然可以用「還原購買」取回）。你可以選擇用 Google 或 Apple 帳號登入（透過 Google Firebase Authentication），我們會取得你的 email、名稱與帳號 ID，用來把你購買的 Pro 綁定到帳號、提供雲端同步、回覆你送出的意見回饋，以及在你要求刪除帳號或查詢資料時確認是你本人。登入時 Firebase Authentication 也會記錄 IP 位址並保存數週，用來防止濫用。</p>
 
 <h2>3. 雲端同步（選用；音叉、練唱錄音）</h2>
 <p>登入後，你可以把自己建立的資料同步到帳號，換裝置或重裝 App 時不會不見。同步的資料只用來在你的裝置之間同步，以及在你換裝置或重裝時還原。</p>
@@ -45,7 +45,7 @@
 
 <h2>6. 使用統計與當機報告</h2>
 <ul>
-<li><strong>使用統計</strong>（音叉、節拍器）：使用 Google Analytics for Firebase，收集使用了哪些功能、畫面停留、App 版本、裝置型號、作業系統、以 IP 推估的國家或地區，以及一個隨機產生的 App 執行個體 ID。用來了解哪些功能有人用、改善 App。不包含你的錄音、歌曲、歌詞或筆記內容。Google 怎麼處理這些資料，見 <a href="https://policies.google.com/technologies/partner-sites">Google 如何使用合作夥伴網站或應用程式的資料</a>。你可以在 App 的「設定 → 分享使用資料」關閉，關閉後不再傳送使用統計。</li>
+<li><strong>使用統計</strong>（音叉、節拍器）：使用 Google Analytics for Firebase，收集使用了哪些功能、畫面停留、App 版本、裝置型號、作業系統、以 IP 推估的國家或地區、一個隨機產生的 App 執行個體 ID，以及裝置識別碼（Android 的廣告 ID；iOS、macOS 的供應商識別碼 IDFV）。用來了解哪些功能有人用、改善 App。不包含你的錄音、歌曲、歌詞或筆記內容。Google 怎麼處理這些資料，見 <a href="https://policies.google.com/technologies/partner-sites">Google 如何使用合作夥伴網站或應用程式的資料</a>。你可以在 App 的「設定 → 分享使用資料」關閉，關閉後不再傳送使用統計。</li>
 <li><strong>當機報告</strong>：使用 Firebase Crashlytics，在 App 當機或發生錯誤時傳送錯誤紀錄、裝置型號、作業系統與一個隨機的安裝 ID，用來修正問題。</li>
 <li><strong>App 驗證</strong>：使用 Firebase App Check 確認連到我們服務的是正版 App，會傳送裝置的驗證權杖。</li>
 <li><strong>遠端設定</strong>：使用 Firebase Remote Config 取得 App 的設定（例如這一版還能不能使用、本政策有沒有更新），會傳送 App 版本、語系、國家或地區、作業系統版本與一個隨機的安裝 ID。</li>
@@ -68,7 +68,7 @@
 <ul>
 <li>帳號、購買紀錄與同步的資料保存到你刪除帳號為止，刪除帳號時一起從雲端刪除；在 App 內刪除時，這台裝置上同步的資料也會移除。你可以在 App 的「帳號 → 帳號資訊 → 刪除帳號」刪除，或寫信給我們。說明見 <a href="delete-account.html" data-page="delete-account.html">刪除帳號與資料</a>。</li>
 <li>練唱錄音放在你 Google 雲端硬碟的錄音檔屬於你的 Google 帳號，關閉同步或刪除帳號都不會刪除它們，你可以到 Google 雲端硬碟自行刪除。</li>
-<li>意見回饋保留到你在「我的回饋」刪除為止，刪除後 180 天內從資料庫清除。在 App 內刪除帳號時，你在登入時送出的回饋會連同截圖立即刪除，不用等 180 天。沒有登入時送出的回饋沒有連到你的帳號，不會跟著刪除，要在送出的那台裝置的「我的回饋」刪除；已經移除 App 或換了裝置的話，可以寫信給我們（寫明 App 名稱、大約的送出時間與內容），我們會替你刪除。</li>
+<li>意見回饋保留到你在「我的回饋」刪除為止，刪除後 180 天內從資料庫清除。刪除帳號時，你在登入時送出的回饋會連同截圖一起刪除，不用等 180 天（在 App 內刪除是立即；寫信要求的，在確認是本人後 30 天內）。沒有登入時送出的回饋沒有連到你的帳號，不會跟著刪除，要在送出的那台裝置的「我的回饋」刪除；已經移除 App 或換了裝置的話，可以寫信給我們（寫明 App 名稱、大約的送出時間與內容），我們會替你刪除。</li>
 <li>為了在系統故障時復原資料，雲端資料有備份。刪除帳號或資料後，它們可能還留在備份中最長約 12 週，之後隨備份輪替自動清除；備份只用於系統故障時的復原。登入帳號資料（email、名稱、帳號 ID）由 Firebase Authentication 在 180 天內從它的系統與備份中清除。</li>
 <li>使用統計最多保存 2 年，之後刪除，或只保留不含任何 ID 的彙總數字。</li>
 <li>當機報告由 Firebase Crashlytics 保存 90 天。</li>
@@ -106,7 +106,7 @@
 <p>Sing Practice needs microphone access. The microphone is used only while you record, monitor yourself or use the recording preview. Recorded audio is stored on your device, and is uploaded to your own Google Drive only if you turn on cloud sync.</p>
 
 <h2>2. Account (optional)</h2>
-<p>Signing in is optional: without it you can still use the apps, but you cannot use cloud sync or use an account to get Pro back on another device. If you sign in with Google or Apple (through Google Firebase Authentication), we receive your email, name and account ID. We use them to link your Pro purchase to your account, to provide cloud sync, to reply to feedback you send, and to confirm it is you when you ask us to delete your account or ask about your data. When you sign in, Firebase Authentication also logs your IP address and keeps it for a few weeks to prevent abuse.</p>
+<p>Signing in is optional: without it you can still use the apps, but you cannot use cloud sync or use a sign-in account to get Pro on another platform (you can still use Restore Purchase with the same store account). If you sign in with Google or Apple (through Google Firebase Authentication), we receive your email, name and account ID. We use them to link your Pro purchase to your account, to provide cloud sync, to reply to feedback you send, and to confirm it is you when you ask us to delete your account or ask about your data. When you sign in, Firebase Authentication also logs your IP address and keeps it for a few weeks to prevent abuse.</p>
 
 <h2>3. Cloud sync (optional; Tuning Fork, Sing Practice)</h2>
 <p>After signing in, you can sync the things you create to your account so they are not lost when you switch devices or reinstall the app. Synced data is used only to sync your data across your devices and to restore it when you switch devices or reinstall.</p>
@@ -130,7 +130,7 @@
 
 <h2>6. Usage statistics and crash reports</h2>
 <ul>
-<li><strong>Usage statistics</strong> (Tuning Fork, Metronome): we use Google Analytics for Firebase to collect which features are used, screen views, app version, device model, operating system, country or region estimated from your IP address, and a randomly generated app instance ID. We use this to learn which features are used and to improve the apps. It never includes the content of your recordings, songs, lyrics or notes. See <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a> for how Google handles this data. You can turn it off in the app under Settings → Share usage data; after that, no usage statistics are sent.</li>
+<li><strong>Usage statistics</strong> (Tuning Fork, Metronome): we use Google Analytics for Firebase to collect which features are used, screen views, app version, device model, operating system, country or region estimated from your IP address, a randomly generated app instance ID, and a device identifier (the advertising ID on Android; the vendor identifier, IDFV, on iOS and macOS). We use this to learn which features are used and to improve the apps. It never includes the content of your recordings, songs, lyrics or notes. See <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a> for how Google handles this data. You can turn it off in the app under Settings → Share usage data; after that, no usage statistics are sent.</li>
 <li><strong>Crash reports</strong>: we use Firebase Crashlytics to send the error log, device model, operating system and a random installation ID when the app crashes or hits an error, so we can fix the problem.</li>
 <li><strong>App verification</strong>: we use Firebase App Check to confirm that requests to our services come from the genuine app. It sends a device attestation token.</li>
 <li><strong>Remote configuration</strong>: we use Firebase Remote Config to fetch app settings (for example, whether this version is still supported and whether this policy has been updated). It sends the app version, language, country or region, operating system version and a random installation ID.</li>
@@ -153,7 +153,7 @@
 <ul>
 <li>Your account, purchase records and synced data are kept until you delete your account, and are deleted from the cloud together with it. If you delete it in the app, synced data on that device is removed as well. You can delete it in the app under Account → Account info → Delete account, or by emailing us. See <a href="delete-account.html#en" data-page="delete-account.html">Delete your account and data</a>.</li>
 <li>Sing Practice audio files in your Google Drive belong to your Google account. Turning off sync or deleting your account does not delete them; you can delete them yourself in Google Drive.</li>
-<li>Feedback is kept until you delete it under My feedback, and is removed from our database within 180 days after that. When you delete your account in the app, the feedback you sent while signed in is deleted immediately, including its screenshots; the 180 days do not apply. Feedback you sent without signing in is not linked to your account and is not deleted with it: delete it under My feedback on the device that sent it. If you have uninstalled the app or changed devices, email us with the app name and roughly when and what you sent, and we will delete it for you.</li>
+<li>Feedback is kept until you delete it under My feedback, and is removed from our database within 180 days after that. When you delete your account, the feedback you sent while signed in is deleted with it, including its screenshots, without waiting 180 days (immediately in the app, or within 30 days after we confirm it is you if you ask by email). Feedback you sent without signing in is not linked to your account and is not deleted with it: delete it under My feedback on the device that sent it. If you have uninstalled the app or changed devices, email us with the app name and roughly when and what you sent, and we will delete it for you.</li>
 <li>To recover from system failures, our cloud data is backed up. After you delete your account or data, it may remain in backups for up to about 12 weeks, after which it is removed automatically as backups rotate. Backups are used only to recover from system failures. Firebase Authentication removes sign-in account data (email, name, account ID) from its systems and backups within 180 days.</li>
 <li>Usage statistics are kept for at most 2 years. After that they are deleted, or only aggregate numbers without any ID are kept.</li>
 <li>Crash reports are kept by Firebase Crashlytics for 90 days.</li>
