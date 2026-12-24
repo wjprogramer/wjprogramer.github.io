@@ -34,14 +34,14 @@
   <li>App 只要求 Google 的 <code>drive.file</code> 權限：只能存取 App 自己建立的檔案與資料夾，看不到你雲端硬碟裡的其他檔案。你可以隨時在 <a href="https://myaccount.google.com/connections">Google 帳號的第三方連結</a>撤銷這個權限。</li>
   <li>練唱錄音使用與傳輸從 Google API 取得的資訊，會遵守 <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API 服務使用者資料政策</a>，包括「有限使用」（Limited Use）規定。</li>
   </ul></li>
-<li><strong>關閉同步（練唱錄音）、登出</strong>：關閉同步時，你可以選擇把同步的資料從這台裝置移除，或留在這台。登出時，同步的資料會從這台裝置移除；雲端上的還在，再登入就會回來。</li>
+<li><strong>關閉同步（練唱錄音）、登出</strong>：關閉同步時，你可以選擇把同步的資料從這台裝置移除，或留在這台。登出時，同步的資料會從這台裝置移除；雲端上的還在，再登入就會回來（練唱錄音還要再開啟「雲端同步」）。</li>
 </ul>
 
 <h2>4. 購買 Pro</h2>
 <p>付款由 Google Play 或 App Store 處理，我們不會取得你的付款資訊（例如卡號）。我們會收到購買紀錄（商品、交易編號、時間）用來開通 Pro；如果你有登入，購買紀錄會與帳號一起存在 Google Firebase（Cloud Firestore）。</p>
 
 <h2>5. 意見回饋（選用）</h2>
-<p>你在 App 的「意見回饋」送出時，我們會收到你寫的內容與附上的截圖、App 名稱與版本、裝置的系統版本（可能包含裝置型號代碼）與語系，以及一個這台裝置專用的匿名 ID（讓你在「我的回饋」看到自己送過的回饋）。有登入的話，也會收到你的帳號 ID 與 email，用來寄回覆給你。回饋存在 Google Firebase（Cloud Firestore、Cloud Storage），只用來回覆你和改善 App。</p>
+<p>你在 App 的「意見回饋」送出時，我們會收到你寫的內容、附上的截圖（如果有）、App 名稱與版本、裝置的系統版本（可能包含裝置型號代碼）與語系，以及一個這台裝置專用的匿名 ID（讓你在「我的回饋」看到自己送過的回饋）。有登入的話，也會收到你的帳號 ID 與 email，用來寄回覆給你。回饋存在 Google Firebase（Cloud Firestore、Cloud Storage），只用來回覆你和改善 App。</p>
 
 <h2>6. 使用統計與當機報告</h2>
 <ul>
@@ -52,17 +52,23 @@
 </ul>
 
 <h2>7. 廣告</h2>
-<p>免費版會顯示 Google AdMob 廣告。AdMob 會自動收集：裝置的識別碼（例如廣告 ID、Android 的 App Set ID）、以 IP 推估的大致位置、你在 App 裡的互動（例如開啟 App、點按，以及廣告的瀏覽與點擊），以及診斷資訊（例如當機紀錄、啟動時間、耗電），用於投放廣告、分析與防止詐騙；Google 可能依其政策提供個人化廣告。詳見 <a href="https://policies.google.com/technologies/partner-sites">Google 如何使用合作夥伴網站或應用程式的資料</a>。你可以在裝置的隱私或廣告設定中限制廣告追蹤、重設或停用廣告 ID。購買 Pro 後不會顯示廣告。</p>
+<p>免費版會顯示 Google AdMob 廣告。AdMob 會自動收集：裝置的識別碼（例如廣告 ID、Android 的 App Set ID）、以 IP 推估的大致位置、你在 App 裡的互動（例如開啟 App、點按，以及廣告的瀏覽與點擊），以及診斷資訊（例如當機紀錄、啟動時間、耗電），用於投放廣告、分析與防止詐騙。Google 與其廣告合作夥伴可能使用 cookie、IP 位址、裝置識別碼或類似技術收集這些資訊，並可能依其政策提供個人化廣告。詳見 <a href="https://policies.google.com/technologies/partner-sites">Google 如何使用合作夥伴網站或應用程式的資料</a>。你可以在裝置的隱私或廣告設定中限制廣告追蹤、重設或停用廣告 ID。購買 Pro 後不會顯示廣告。</p>
 
 <h2>8. 與誰共用</h2>
-<p>我們不會出售你的個人資料。上述資料由下列服務代為處理：Google（Firebase、Google 雲端硬碟、AdMob、Google Play）與 Apple（Sign in with Apple、App Store）。它們各自依其隱私權政策處理資料，提供的保護與本政策所述相同或同等。這些服務的伺服器可能位於你所在地以外的國家或地區（例如美國），你的資料可能在那裡儲存與處理。除法律要求外，我們不會把資料提供給其他第三方。</p>
+<p>我們不會出售你的個人資料。上述資料只會由我們與下列服務處理：</p>
+<ul>
+<li><strong>Google Firebase</strong>：受我們委託，代為儲存與處理資料。</li>
+<li><strong>Google AdMob、Google Play、Google 登入，以及 Apple 的 App Store、Sign in with Apple</strong>：各自依其隱私權政策處理資料。</li>
+<li><strong>Google 雲端硬碟</strong>（練唱錄音）：錄音檔存在你自己的 Google 帳號裡，依你和 Google 之間的條款處理。</li>
+</ul>
+<p>這些服務提供的保護與本政策所述相同或同等。資料會在台灣，以及這些服務的伺服器所在的國家或地區（例如美國）以電子方式儲存與處理。除法律要求外，我們不會把資料提供給其他第三方。</p>
 
 <h2>9. 保存與刪除</h2>
 <ul>
 <li>帳號、購買紀錄與同步的資料保存到你刪除帳號為止，刪除帳號時一起從雲端刪除，這台裝置上同步的資料也會移除。你可以在 App 的「帳號 → 帳號資訊 → 刪除帳號」刪除，或寫信給我們。說明見 <a href="delete-account.html" data-page="delete-account.html">刪除帳號與資料</a>。</li>
 <li>練唱錄音放在你 Google 雲端硬碟的錄音檔屬於你的 Google 帳號，關閉同步或刪除帳號都不會刪除它們，你可以到 Google 雲端硬碟自行刪除。</li>
-<li>意見回饋保留到你在「我的回饋」刪除為止，刪除後 180 天內永久清除。刪除帳號時，你登入後送出的回饋會連同截圖一起刪除。沒有登入時送出的回饋沒有連到你的帳號，不會跟著刪除，要在送出的那台裝置的「我的回饋」刪除；已經移除 App 或換了裝置的話，可以寫信給我們（寫明 App 名稱、大約的送出時間與內容），我們會替你刪除。</li>
-<li>為了在系統故障時復原資料，雲端資料有備份。刪除帳號或資料後，它們可能還留在備份中最長約 12 週，之後隨備份輪替自動清除；備份只用於系統故障時的復原。</li>
+<li>意見回饋保留到你在「我的回饋」刪除為止，刪除後 180 天內永久清除。在 App 內刪除帳號時，你在登入時送出的回饋會連同截圖立即刪除，不用等 180 天。沒有登入時送出的回饋沒有連到你的帳號，不會跟著刪除，要在送出的那台裝置的「我的回饋」刪除；已經移除 App 或換了裝置的話，可以寫信給我們（寫明 App 名稱、大約的送出時間與內容），我們會替你刪除。</li>
+<li>為了在系統故障時復原資料，雲端資料有備份。刪除帳號或資料後，它們可能還留在備份中最長約 12 週，之後隨備份輪替自動清除；備份只用於系統故障時的復原。登入帳號資料（email、名稱、帳號 ID）由 Firebase Authentication 在 180 天內從它的系統與備份中清除。</li>
 <li>使用統計最多保存 2 年，之後刪除，或只保留不含任何 ID 的彙總數字。</li>
 <li>當機報告由 Firebase Crashlytics 保存 90 天。</li>
 <li>Google Play 與 App Store 的交易紀錄由 Google、Apple 依其規定保存，不在我們的刪除範圍內。</li>
@@ -72,7 +78,7 @@
 <p>App 與我們使用的服務之間的網路傳輸都使用加密連線（HTTPS）。我們會採取合理的措施保護資料，但沒有任何傳輸或儲存方式能保證絕對安全。</p>
 
 <h2>11. 兒童</h2>
-<p>這些 App 不以 13 歲以下（你所在地的法律規定更高年齡時，以該年齡為準）的兒童為對象，我們也不會在知情的情況下收集兒童的個人資料。如果你認為有兒童向我們提供了個人資料，請寫信告訴我們，我們會刪除。</p>
+<p>這些 App 不以未滿 13 歲（你所在地的法律規定更高年齡時，以該年齡為準）的兒童為對象，我們也不會在知情的情況下收集兒童的個人資料。如果你認為有兒童向我們提供了個人資料，請寫信告訴我們，我們會刪除。</p>
 
 <h2>12. 你的權利</h2>
 <p>對於我們保有的你的個人資料，你可以要求查詢或閱覽、取得複本、補充或更正、停止蒐集、處理或利用，以及刪除。</p>
@@ -112,7 +118,7 @@
   <li>The app only asks for Google's <code>drive.file</code> permission: it can access only the files and folders it created, and cannot see anything else in your Drive. You can revoke this permission at any time under <a href="https://myaccount.google.com/connections">third-party connections in your Google Account</a>.</li>
   <li>Sing Practice's use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</li>
   </ul></li>
-<li><strong>Turning off sync (Sing Practice) and signing out</strong>: when you turn off sync, you choose whether to remove the synced data from this device or keep it here. When you sign out, synced data is removed from this device; it stays in the cloud and comes back when you sign in again.</li>
+<li><strong>Turning off sync (Sing Practice) and signing out</strong>: when you turn off sync, you choose whether to remove the synced data from this device or keep it here. When you sign out, synced data is removed from this device; it stays in the cloud and comes back when you sign in again (in Sing Practice, you also need to turn on Cloud sync again).</li>
 </ul>
 
 <h2>4. Buying Pro</h2>
@@ -130,17 +136,23 @@
 </ul>
 
 <h2>7. Ads</h2>
-<p>The free version shows Google AdMob ads. AdMob automatically collects device identifiers (such as the advertising ID and, on Android, the app set ID), approximate location estimated from your IP address, your interactions with the app (such as app launches, taps, and ad views and clicks), and diagnostic information (such as crash logs, launch time and energy usage), for advertising, analytics and fraud prevention. Google may show personalized ads under its own policies; see <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a>. You can limit ad tracking, or reset or turn off the advertising ID, in your device's privacy or ad settings. Pro removes the ads.</p>
+<p>The free version shows Google AdMob ads. AdMob automatically collects device identifiers (such as the advertising ID and, on Android, the app set ID), approximate location estimated from your IP address, your interactions with the app (such as app launches, taps, and ad views and clicks), and diagnostic information (such as crash logs, launch time and energy usage), for advertising, analytics and fraud prevention. Google and its ad partners may use cookies, IP addresses, device identifiers or similar technologies to collect this information, and may show personalized ads under their own policies; see <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a>. You can limit ad tracking, or reset or turn off the advertising ID, in your device's privacy or ad settings. Pro removes the ads.</p>
 
 <h2>8. Sharing</h2>
-<p>We do not sell your personal data. The data above is processed for us by Google (Firebase, Google Drive, AdMob, Google Play) and Apple (Sign in with Apple, App Store). Each handles data under its own privacy policy and provides the same or equal protection of your data as described in this policy. Their servers may be located outside your country or region (for example in the United States), so your data may be stored and processed there. We do not give data to any other third party unless the law requires it.</p>
+<p>We do not sell your personal data. The data above is handled only by us and the following services:</p>
+<ul>
+<li><strong>Google Firebase</strong> stores and processes data on our behalf.</li>
+<li><strong>Google AdMob, Google Play and Google Sign-In, and Apple's App Store and Sign in with Apple</strong> each handle data under their own privacy policies.</li>
+<li><strong>Google Drive</strong> (Sing Practice): the audio files are stored in your own Google account, under the terms between you and Google.</li>
+</ul>
+<p>These services provide the same or equal protection of your data as described in this policy. Data is stored and processed electronically in Taiwan and in the countries or regions where these services have servers (for example the United States). We do not give data to any other third party unless the law requires it.</p>
 
 <h2>9. Retention and deletion</h2>
 <ul>
 <li>Your account, purchase records and synced data are kept until you delete your account, and are deleted from the cloud together with it; synced data on this device is removed as well. You can delete it in the app under Account → Account info → Delete account, or by emailing us. See <a href="delete-account.html#en" data-page="delete-account.html">Delete your account and data</a>.</li>
 <li>Sing Practice audio files in your Google Drive belong to your Google account. Turning off sync or deleting your account does not delete them; you can delete them yourself in Google Drive.</li>
-<li>Feedback is kept until you delete it under My feedback, and is permanently removed within 180 days after that. When you delete your account, the feedback you sent while signed in is deleted with it, including its screenshots. Feedback you sent without signing in is not linked to your account and is not deleted with it: delete it under My feedback on the device that sent it. If you have uninstalled the app or changed devices, email us with the app name and roughly when and what you sent, and we will delete it for you.</li>
-<li>To recover from system failures, our cloud data is backed up. After you delete your account or data, it may remain in backups for up to about 12 weeks, after which it is removed automatically as backups rotate. Backups are used only to recover from system failures.</li>
+<li>Feedback is kept until you delete it under My feedback, and is permanently removed within 180 days after that. When you delete your account in the app, the feedback you sent while signed in is deleted immediately, including its screenshots; the 180 days do not apply. Feedback you sent without signing in is not linked to your account and is not deleted with it: delete it under My feedback on the device that sent it. If you have uninstalled the app or changed devices, email us with the app name and roughly when and what you sent, and we will delete it for you.</li>
+<li>To recover from system failures, our cloud data is backed up. After you delete your account or data, it may remain in backups for up to about 12 weeks, after which it is removed automatically as backups rotate. Backups are used only to recover from system failures. Firebase Authentication removes sign-in account data (email, name, account ID) from its systems and backups within 180 days.</li>
 <li>Usage statistics are kept for at most 2 years. After that they are deleted, or only aggregate numbers without any ID are kept.</li>
 <li>Crash reports are kept by Firebase Crashlytics for 90 days.</li>
 <li>Google Play and App Store transaction records are kept by Google and Apple under their own rules and are outside the scope of our deletion.</li>
