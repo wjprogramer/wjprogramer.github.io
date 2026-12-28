@@ -17,44 +17,44 @@
 <p>本政策適用於 Fulgens 推出的以下 App（Android、iOS、macOS 版本）：音叉（Tuning Fork）、節拍器（Metronome）、簡譜（Numbered Notation）、練唱錄音（Sing Practice）。Fulgens 是個人開發者吳偉傑經營的品牌；本政策所稱「我們」即指吳偉傑，是下述個人資料的蒐集者。以下說明這些 App 收集哪些資料、用途、與誰共用，以及你如何刪除資料。</p>
 
 <h2>1. 只存在你裝置上的資料</h2>
-<p>沒有使用雲端同步時，你的設定、歌曲與樂譜、錄音、標記與筆記、預設集、練習紀錄都只存在你的裝置上；除了本段最後列出的例外，我們不會上傳或讀取。你登入並使用雲端同步後，第 3 節列出的資料才會同步到雲端。第 5 到 7 節的資料（意見回饋、使用統計、當機報告、廣告等）則照各節的說明傳送，跟有沒有登入無關。</p>
+<p>沒有使用雲端同步時，你的設定、歌曲與樂譜、錄音、標記與筆記、預設集、練習紀錄都只存在你的裝置上；除了第 5 到 7 節說明的資料，我們不會上傳或讀取。如果開了系統備份（例如 Google 或 iCloud 備份），你自己帳號的備份裡可能也有一份，我們讀不到。你登入並使用雲端同步後，第 3 節列出的資料才會同步到雲端。第 5 到 7 節的資料（意見回饋、使用統計、當機報告、廣告等）則照各節的說明傳送，跟有沒有登入無關。</p>
 <p>練唱錄音需要麥克風權限：只有在你按下錄音、開啟監聽或錄音預覽時才會使用麥克風，錄下的聲音存在你的裝置上；只有你開啟雲端同步時，才會上傳到你自己的 Google 雲端硬碟。</p>
 
 <h2>2. 帳號（選用）</h2>
-<p>登入不是必要的：不登入也能使用 App，只是不能使用雲端同步，也不能靠登入帳號在另一個平台使用 Pro（同一個商店帳號仍然可以用「還原購買」取回）。你可以選擇用 Google 或 Apple 帳號登入（透過 Google Firebase Authentication），我們會取得你的 email、名稱、頭像網址（如果有）與帳號 ID，用來把你購買的 Pro 綁定到帳號、提供雲端同步、回覆你送出的意見回饋，以及在你要求刪除帳號或查詢資料時確認是你本人。登入時 Firebase Authentication 也會記錄 IP 位址並保存數週，用來防止濫用。Fulgens 的 App 共用同一個帳號：刪除帳號時，它在所有 Fulgens App 的雲端資料會一起刪除。</p>
+<p>登入不是必要的：不登入也能使用 App，只是不能使用雲端同步，也不能靠登入帳號在另一個平台使用 Pro（同一個商店帳號仍然可以用「還原購買」取回）。你可以選擇用 Google 或 Apple 帳號登入（透過 Google Firebase Authentication），我們會取得你的 email、名稱、頭像網址（如果有）與帳號 ID，用來把你購買的 Pro 綁定到帳號、提供雲端同步、處理你在登入時送出的意見回饋，以及在你要求刪除帳號或查詢資料時確認是你本人。登入時 Firebase Authentication 也會記錄 IP 位址並保存數週，用來防止濫用。Fulgens 的 App 共用同一個帳號：刪除帳號時，它在所有 Fulgens App 的雲端資料會一起刪除。</p>
 
 <h2>3. 雲端同步（選用；音叉、練唱錄音）</h2>
-<p>登入後，你可以把自己建立的資料同步到帳號，換裝置或重裝 App 時不會不見。同步的資料只用來在你的裝置之間同步，以及在你換裝置或重裝時還原。</p>
+<p>登入後，你可以把自己建立的資料同步到帳號，換裝置或重裝 App 時不會不見。同步的資料只用來在你的裝置之間同步，以及在你換裝置或重裝時還原。每筆資料也會記下修改時間和一個隨機產生的裝置代號，用來判斷哪一份比較新。</p>
 <ul>
 <li><strong>音叉</strong>：登入後自動同步你自訂的音色、A4 清單與常用音高，存在 Google Firebase（Cloud Firestore），與帳號綁定。</li>
 <li><strong>練唱錄音</strong>：登入後要在「雲端同步」自己開啟才會同步，每台裝置各自決定。
   <ul>
-  <li>錄音的資訊（標題、筆記、長度、錄音時間、裁剪的位置、錄音的裝置名稱，以及錄音檔的檔名、格式、大小與它在你 Google 雲端硬碟的檔案 ID）、時間點標記、清單，存在 Google Firebase（Cloud Firestore），與帳號綁定。</li>
+  <li>錄音的資訊（標題、筆記、長度、錄音時間、裁剪的位置、錄音用的麥克風名稱（例如耳機的名稱），以及錄音檔的檔名、格式、大小與它在你 Google 雲端硬碟的檔案 ID）、時間點標記、清單，以及雲端同步的設定（錄音檔放在哪個雲端硬碟資料夾），存在 Google Firebase（Cloud Firestore），與帳號綁定。</li>
   <li>錄音檔本身上傳到<strong>你自己的 Google 雲端硬碟</strong>，放在 App 建立的資料夾（以 App 名稱命名）。錄音檔存在你的 Google 帳號裡，由 App 直接上傳，不會經過我們的伺服器；我們看不到也不會取用。</li>
   <li>App 只要求 Google 的 <code>drive.file</code> 權限：只能存取 App 自己建立的檔案與資料夾，看不到你雲端硬碟裡的其他檔案。你可以隨時在 <a href="https://myaccount.google.com/connections">Google 帳號的第三方連結</a>撤銷這個權限。</li>
   <li>練唱錄音使用與傳輸從 Google API 取得的資訊，會遵守 <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API 服務使用者資料政策</a>，包括「有限使用」（Limited Use）規定。</li>
   </ul></li>
-<li><strong>關閉同步（練唱錄音）、登出</strong>：關閉同步時，你可以選擇把同步的資料從這台裝置移除，或留在這台。登出時，同步的資料會從這台裝置移除；雲端上的還在，再登入就會回來（練唱錄音還要再開啟「雲端同步」）。</li>
+<li><strong>關閉同步（練唱錄音）、登出</strong>：關閉同步時，你可以選擇把同步的資料從這台裝置移除，或留在這台。登出時，同步的資料會從這台裝置移除；雲端上的還在，再登入就會回來（練唱錄音還要再開啟「雲端同步」）。移除之後，裝置上可能還留有一份暫存，在手機或平板上移除 App 就會清掉。</li>
 </ul>
 
 <h2>4. 購買 Pro</h2>
 <p>付款由 Google Play 或 App Store 處理，我們不會取得你的付款資訊（例如卡號）。我們會收到購買紀錄（商品、交易編號、時間）用來開通 Pro；如果你有登入，購買紀錄會與帳號一起存在 Google Firebase（Cloud Firestore）。</p>
 
 <h2>5. 意見回饋（選用）</h2>
-<p>你在 App 的「意見回饋」送出時，我們會收到你寫的內容、附上的截圖（如果有）、App 名稱與版本、裝置的系統版本（可能包含裝置型號代碼）與語系，以及一個這台裝置專用的匿名 ID（讓你在「我的回饋」看到自己送過的回饋）。有登入的話，也會收到你的帳號 ID 與 email，用來寄回覆給你。回饋存在 Google Firebase（Cloud Firestore、Cloud Storage），只用來回覆你和改善 App。不送出回饋不影響使用 App。</p>
+<p>你在 App 的「意見回饋」送出時，我們會收到你寫的內容、附上的截圖（如果有）、App 名稱與版本、裝置的系統版本（可能包含裝置型號代碼）與語系，以及一個這台裝置專用的匿名 ID（讓你在「我的回饋」看到自己送過的回饋）。有登入的話，也會收到你的帳號 ID 與 email，用來在刪除帳號時一併刪除這些回饋，以及需要時與你聯絡。我們的回覆會顯示在 App 的「我的回饋」。回饋存在 Google Firebase（Cloud Firestore、Cloud Storage），只用來回覆你和改善 App。不送出回饋不影響使用 App。</p>
 <p>你寫信給我們時，我們會收到你的 email 與信件內容，存在我們的 Gmail 信箱，只用來處理你的來信和後續問題。刪除帳號不會自動刪除這些信件，你可以隨時寫信要求我們刪除。</p>
 
 <h2>6. 使用統計與當機報告</h2>
 <ul>
-<li><strong>使用統計</strong>（音叉、節拍器）：使用 Google Analytics for Firebase，收集使用了哪些功能、畫面停留、設定的選擇、練習小遊戲的作答結果、是否為 Pro 與 App 內購買（商品、價格）、App 版本、裝置型號、作業系統、以 IP 推估的國家或地區、一個隨機產生的 App 執行個體 ID，以及裝置識別碼（Android 的廣告 ID；iOS、macOS 的供應商識別碼 IDFV）。用來了解哪些功能有人用、改善 App。不包含你的錄音、歌曲、歌詞或筆記內容。Google 怎麼處理這些資料，見 <a href="https://policies.google.com/technologies/partner-sites">Google 如何使用合作夥伴網站或應用程式的資料</a>。你可以在 App 的「設定 → 分享使用資料」關閉，關閉後不再傳送使用統計，也不影響使用 App。</li>
-<li><strong>當機報告</strong>：使用 Firebase Crashlytics，在 App 當機或發生錯誤時傳送錯誤紀錄、裝置型號、作業系統與一個隨機的安裝 ID，用來修正問題。</li>
+<li><strong>使用統計</strong>（音叉、節拍器）：使用 Google Analytics for Firebase，收集使用了哪些功能、看了哪些畫面與停留時間、設定的選擇、練習小遊戲的作答結果、是否為 Pro 與 App 內購買（商品、價格）、App 版本、裝置型號、作業系統、以 IP 推估的大概位置（例如國家、城市）、一個隨機產生的 App 執行個體 ID，以及裝置識別碼（Android 的廣告 ID；iOS、macOS 的供應商識別碼 IDFV）。用來了解哪些功能有人用、改善 App。不包含你的錄音、歌曲、歌詞或筆記內容。Google 怎麼處理這些資料，見 <a href="https://policies.google.com/technologies/partner-sites">Google 如何使用合作夥伴網站或應用程式的資料</a>。你可以在 App 的「帳號 → 設定 → 分享使用資料」關閉，關閉後不再傳送使用統計，也不影響使用 App。</li>
+<li><strong>當機報告</strong>：使用 Firebase Crashlytics，在 App 當機或發生錯誤時傳送錯誤紀錄、發生前 App 內的操作紀錄、裝置型號、作業系統與一個隨機的安裝 ID，用來修正問題。</li>
 <li><strong>伺服器記錄</strong>：App 連到我們的後端時（例如把 Pro 綁定到帳號、送出或查看意見回饋、刪除帳號），Google Cloud 會記錄 IP 位址、時間、App 版本、平台與處理結果，用來排查問題和防止濫用。</li>
 <li><strong>App 驗證</strong>：使用 Firebase App Check 確認連到我們服務的是正版 App，會傳送裝置的驗證權杖。</li>
 <li><strong>遠端設定</strong>：使用 Firebase Remote Config 取得 App 的設定（例如這一版還能不能使用、本政策有沒有更新），會傳送 App 版本、語系、國家或地區、作業系統版本與一個隨機的安裝 ID。</li>
 </ul>
 
 <h2>7. 廣告</h2>
-<p>免費版會顯示 Google AdMob 廣告。AdMob 會自動收集：裝置的識別碼（Android 的廣告 ID 與 App Set ID；iOS 版不會要求追蹤權限，所以不會取得廣告識別碼 IDFA，只使用限於這個 App 或同一開發者的 App 範圍內的識別碼）、以 IP 推估的大致位置、你在 App 裡的互動（例如開啟 App、點按，以及廣告的瀏覽與點擊），以及診斷資訊（例如當機紀錄、啟動時間、耗電），用於投放廣告、分析與防止詐騙。Google 與其廣告合作夥伴可能使用 cookie、IP 位址、裝置識別碼或類似技術收集這些資訊，並可能依其政策提供個人化廣告。詳見 <a href="https://policies.google.com/technologies/partner-sites">Google 如何使用合作夥伴網站或應用程式的資料</a>。你可以在裝置的隱私或廣告設定中限制廣告追蹤、重設或停用廣告 ID。購買 Pro 後不會顯示廣告。</p>
+<p>Android 和 iOS 的免費版會顯示 Google AdMob 廣告。AdMob 會自動收集：裝置的識別碼（Android 的廣告 ID 與 App Set ID；iOS 版不會要求追蹤權限，所以不會取得廣告識別碼 IDFA，只使用限於這個 App 或同一開發者的 App 範圍內的識別碼）、以 IP 推估的大致位置、你在 App 裡的互動（例如開啟 App、點按，以及廣告的瀏覽與點擊），以及診斷資訊（例如當機紀錄、啟動時間、耗電），用於投放廣告、分析與防止詐騙。Google 與其廣告合作夥伴可能使用 cookie、IP 位址、裝置識別碼或類似技術收集這些資訊，並可能依其政策提供個人化廣告。詳見 <a href="https://policies.google.com/technologies/partner-sites">Google 如何使用合作夥伴網站或應用程式的資料</a>。你可以在裝置的隱私或廣告設定中限制廣告追蹤、重設或停用廣告 ID；在需要廣告同意的地區（例如歐洲經濟區、英國），也可以在 App 設定裡的「廣告隱私選項」更改或撤回同意。購買 Pro 後不會顯示廣告。</p>
 
 <h2>8. 與誰共用</h2>
 <p>我們不會出售你的個人資料。上述資料只會由我們與下列服務處理：</p>
@@ -68,9 +68,9 @@
 
 <h2>9. 保存與刪除</h2>
 <ul>
-<li>帳號、購買紀錄與同步的資料保存到你刪除帳號為止。在 App 內刪除帳號時，登入帳號、Pro 權益與購買紀錄會馬上從雲端刪除，同步的資料最晚 30 天內從雲端永久刪除，這台裝置上同步的資料也會移除；寫信要求刪除帳號的，在確認是本人後 30 天內從雲端刪除上述資料。備份與登入服務的保存期限見下方。你可以在 App 的「帳號 → 帳號資訊 → 刪除帳號」刪除，或寫信給我們。說明見 <a href="delete-account.html" data-page="delete-account.html">刪除帳號與資料</a>。</li>
+<li>帳號、購買紀錄與同步的資料保存到你刪除帳號為止。你在 App 裡刪掉的同步項目，雲端只會標成已刪除（讓其他裝置也跟著刪），內容也保存到那時候。在 App 內刪除帳號時，登入帳號、Pro 權益與購買紀錄會馬上從雲端刪除，同步的資料最晚 30 天內從雲端永久刪除，那個 App 在這台裝置上同步的資料也會移除；寫信要求刪除帳號的，在確認是本人後 30 天內從雲端刪除上述資料。備份與登入服務的保存期限見下方。你可以在 App 的「帳號 → 帳號資訊 → 刪除帳號」刪除，或寫信給我們。說明見 <a href="delete-account.html" data-page="delete-account.html">刪除帳號與資料</a>。</li>
 <li>練唱錄音放在你 Google 雲端硬碟的錄音檔屬於你的 Google 帳號，關閉同步或刪除帳號都不會刪除它們，你可以到 Google 雲端硬碟自行刪除。</li>
-<li>意見回饋保留到你在「我的回饋」刪除為止，刪除後 180 天內從資料庫清除。刪除帳號時，你在登入時送出的回饋會連同截圖一起刪除，不用等 180 天（在 App 內刪除是立即；寫信要求的，在確認是本人後 30 天內）。沒有登入時送出的回饋沒有連到你的帳號，不會跟著刪除，要在送出的那台裝置的「我的回饋」刪除；已經移除 App 或換了裝置的話，可以寫信給我們（寫明 App 名稱、大約的送出時間與內容），我們會替你刪除。</li>
+<li>意見回饋保留到你在「我的回饋」刪除為止，刪除約 180 天後從資料庫清除。刪除帳號時，你在登入時送出的回饋會連同截圖一起刪除，不用等 180 天（在 App 內刪除是立即；寫信要求的，在確認是本人後 30 天內）。沒有登入時送出的回饋沒有連到你的帳號，不會跟著刪除，要在送出的那台裝置的「我的回饋」刪除；已經移除 App 或換了裝置的話，可以寫信給我們（寫明 App 名稱、大約的送出時間與內容），我們會替你刪除。</li>
 <li>為了在系統故障時復原資料，雲端資料有備份。資料從雲端刪除後，可能還留在備份中最長約 12 週，之後隨備份輪替自動清除；備份只用於系統故障時的復原。登入帳號資料（email、名稱、頭像網址、帳號 ID）由 Firebase Authentication 在 180 天內從它的系統與備份中清除。</li>
 <li>使用統計最多保存 2 年，之後刪除，或只保留不含任何 ID 的彙總數字。</li>
 <li>當機報告由 Firebase Crashlytics 保存 90 天；伺服器記錄保存 30 天。</li>
@@ -87,10 +87,10 @@
 <p>對於我們保有的你的個人資料，你可以要求查詢或閱覽、取得複本、補充或更正、停止蒐集、處理或利用，以及刪除。</p>
 <ul>
 <li>刪除帳號與同步的資料：在 App 的「帳號 → 帳號資訊 → 刪除帳號」。</li>
-<li>停止使用統計：在 App 的「設定 → 分享使用資料」關閉。</li>
-<li>其他要求（例如取得你的資料複本、更正）：寫信到下方的信箱，我們會在法律規定的期限內回覆。為了確認是你本人，我們可能請你用帳號的 email 來信。</li>
+<li>停止使用統計（音叉、節拍器）：在 App 的「帳號 → 設定 → 分享使用資料」關閉。</li>
+<li>其他要求（例如取得你的資料複本、更正）：寫信到下方的信箱，我們會在法律規定的期限內回覆。為了確認是你本人，我們可能請你用帳號的 email 來信。用 Apple 登入並選了「隱藏我的電子郵件」的話，請在信裡告訴我們 Apple 給的轉寄地址（怎麼找見 <a href="delete-account.html" data-page="delete-account.html">刪除帳號與資料</a>），我們會寄確認信到這個地址，你回覆後就能確認。</li>
 </ul>
-<p>你所在地的法律（例如歐盟 GDPR）若給你更多權利，例如資料可攜、反對或限制處理、向主管機關申訴，你同樣可以用上述方式行使。</p>
+<p>你所在地的法律（例如歐盟 GDPR）若給你更多權利，例如資料可攜、反對或限制處理，你同樣可以用上述方式行使；你也可以依法向主管機關申訴。</p>
 
 <h2>13. 政策變更與聯絡我們</h2>
 <p>政策有變更時會更新本頁並修改生效日期；重大變更會在 App 內提示。有任何問題請寫信到 <a href="mailto:wj.programer@gmail.com">wj.programer@gmail.com</a>。</p>
@@ -104,44 +104,44 @@
 <p>This policy applies to the following apps by Fulgens (Android, iOS and macOS): Tuning Fork, Metronome, Numbered Notation and Sing Practice. Fulgens is the brand of Wei Jie Wu (吳偉傑), an individual developer in Taiwan. In this policy, "we" means Wei Jie Wu, who collects and is responsible for the personal data described below. It explains what data these apps collect, why, who it is shared with, and how you can delete it.</p>
 
 <h2>1. Data that stays on your device</h2>
-<p>When you are not using cloud sync, your settings, songs and scores, recordings, marks and notes, presets and practice log are stored only on your device. Except as noted at the end of this paragraph, we do not upload or access them. Only after you sign in and use cloud sync is the data listed in section 3 synced to the cloud. The data in sections 5 to 7 (feedback, usage statistics, crash reports, ads and so on) is sent as described there, whether or not you are signed in.</p>
+<p>When you are not using cloud sync, your settings, songs and scores, recordings, marks and notes, presets and practice log are stored only on your device. Apart from the data described in sections 5 to 7, we do not upload or access them. If system backup (such as Google or iCloud backup) is on, a copy may also be in the backup in your own account, which we cannot read. Only after you sign in and use cloud sync is the data listed in section 3 synced to the cloud. The data in sections 5 to 7 (feedback, usage statistics, crash reports, ads and so on) is sent as described there, whether or not you are signed in.</p>
 <p>Sing Practice needs microphone access. The microphone is used only while you record, monitor yourself or use the recording preview. Recorded audio is stored on your device, and is uploaded to your own Google Drive only if you turn on cloud sync.</p>
 
 <h2>2. Account (optional)</h2>
-<p>Signing in is optional: without it you can still use the apps, but you cannot use cloud sync or use a sign-in account to get Pro on another platform (you can still use Restore Purchase with the same store account). If you sign in with Google or Apple (through Google Firebase Authentication), we receive your email, name, profile picture URL (if any) and account ID. We use them to link your Pro purchase to your account, to provide cloud sync, to reply to feedback you send, and to confirm it is you when you ask us to delete your account or ask about your data. When you sign in, Firebase Authentication also logs your IP address and keeps it for a few weeks to prevent abuse. Fulgens apps share one account: deleting your account deletes its cloud data for all Fulgens apps.</p>
+<p>Signing in is optional: without it you can still use the apps, but you cannot use cloud sync or use a sign-in account to get Pro on another platform (you can still use Restore Purchase with the same store account). If you sign in with Google or Apple (through Google Firebase Authentication), we receive your email, name, profile picture URL (if any) and account ID. We use them to link your Pro purchase to your account, to provide cloud sync, to handle feedback you send while signed in, and to confirm it is you when you ask us to delete your account or ask about your data. When you sign in, Firebase Authentication also logs your IP address and keeps it for a few weeks to prevent abuse. Fulgens apps share one account: deleting your account deletes its cloud data for all Fulgens apps.</p>
 
 <h2>3. Cloud sync (optional; Tuning Fork, Sing Practice)</h2>
-<p>After signing in, you can sync the things you create to your account so they are not lost when you switch devices or reinstall the app. Synced data is used only to sync your data across your devices and to restore it when you switch devices or reinstall.</p>
+<p>After signing in, you can sync the things you create to your account so they are not lost when you switch devices or reinstall the app. Synced data is used only to sync your data across your devices and to restore it when you switch devices or reinstall. Each item also records when it was changed and a randomly generated device ID, used to tell which copy is newer.</p>
 <ul>
 <li><strong>Tuning Fork</strong>: when you are signed in, your custom timbres, A4 list and favorite pitches are synced automatically. They are stored with your account in Google Firebase (Cloud Firestore).</li>
 <li><strong>Sing Practice</strong>: after signing in, sync starts only when you turn on Cloud sync, separately on each device.
   <ul>
-  <li>Recording details (title, notes, length, recording time, trim positions, the name of the device that recorded it, and the audio file's name, format, size and file ID in your Google Drive), time marks and playlists are stored with your account in Google Firebase (Cloud Firestore).</li>
+  <li>Recording details (title, notes, length, recording time, trim positions, the name of the microphone used (such as the name of your headset), and the audio file's name, format, size and file ID in your Google Drive), time marks, lists and cloud sync settings (which Drive folder holds the audio files) are stored with your account in Google Firebase (Cloud Firestore).</li>
   <li>The audio files are uploaded to <strong>your own Google Drive</strong>, in a folder the app creates (named after the app). They stay in your Google account. The app uploads them directly, without passing through our servers; we cannot see or access them.</li>
   <li>The app only asks for Google's <code>drive.file</code> permission: it can access only the files and folders it created, and cannot see anything else in your Drive. You can revoke this permission at any time under <a href="https://myaccount.google.com/connections">third-party connections in your Google Account</a>.</li>
   <li>Sing Practice's use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</li>
   </ul></li>
-<li><strong>Turning off sync (Sing Practice) and signing out</strong>: when you turn off sync, you choose whether to remove the synced data from this device or keep it here. When you sign out, synced data is removed from this device; it stays in the cloud and comes back when you sign in again (in Sing Practice, you also need to turn on Cloud sync again).</li>
+<li><strong>Turning off sync (Sing Practice) and signing out</strong>: when you turn off sync, you choose whether to remove the synced data from this device or keep it here. When you sign out, synced data is removed from this device; it stays in the cloud and comes back when you sign in again (in Sing Practice, you also need to turn on Cloud sync again). After the removal, a cached copy may remain on the device; on a phone or tablet, uninstalling the app clears it.</li>
 </ul>
 
 <h2>4. Buying Pro</h2>
 <p>Payments are handled by Google Play or the App Store. We never receive your payment details (such as card numbers). We receive the purchase record (product, transaction ID, time) to unlock Pro. If you are signed in, the purchase record is stored with your account in Google Firebase (Cloud Firestore).</p>
 
 <h2>5. Feedback (optional)</h2>
-<p>When you send feedback from the app, we receive what you write and any screenshots you attach, the app name and version, your device's system version (which may include a device model code) and language, and an anonymous ID used only on this device (so you can see the feedback you sent under My feedback). If you are signed in, we also receive your account ID and email so we can send you our reply. Feedback is stored in Google Firebase (Cloud Firestore and Cloud Storage) and is used only to reply to you and improve the apps. Not sending feedback does not affect your use of the apps.</p>
+<p>When you send feedback from the app, we receive what you write and any screenshots you attach, the app name and version, your device's system version (which may include a device model code) and language, and an anonymous ID used only on this device (so you can see the feedback you sent under My feedback). If you are signed in, we also receive your account ID and email, so that we can delete this feedback when you delete your account and contact you if needed. Our replies appear under My feedback in the app. Feedback is stored in Google Firebase (Cloud Firestore and Cloud Storage) and is used only to reply to you and improve the apps. Not sending feedback does not affect your use of the apps.</p>
 <p>When you email us, we receive your email address and what you write. It is kept in our Gmail mailbox and used only to handle your message and any follow-up. Deleting your account does not automatically delete these emails; you can email us at any time to have them deleted.</p>
 
 <h2>6. Usage statistics and crash reports</h2>
 <ul>
-<li><strong>Usage statistics</strong> (Tuning Fork, Metronome): we use Google Analytics for Firebase to collect which features are used, screen views, settings you choose, results of practice games, whether you have Pro and in-app purchases (product and price), app version, device model, operating system, country or region estimated from your IP address, a randomly generated app instance ID, and a device identifier (the advertising ID on Android; the vendor identifier, IDFV, on iOS and macOS). We use this to learn which features are used and to improve the apps. It never includes the content of your recordings, songs, lyrics or notes. See <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a> for how Google handles this data. You can turn it off in the app under Settings → Share usage data; after that, no usage statistics are sent, and the app works the same.</li>
-<li><strong>Crash reports</strong>: we use Firebase Crashlytics to send the error log, device model, operating system and a random installation ID when the app crashes or hits an error, so we can fix the problem.</li>
+<li><strong>Usage statistics</strong> (Tuning Fork, Metronome): we use Google Analytics for Firebase to collect which features are used, screen views and time spent on them, settings you choose, results of practice games, whether you have Pro and in-app purchases (product and price), app version, device model, operating system, approximate location estimated from your IP address (such as country and city), a randomly generated app instance ID, and a device identifier (the advertising ID on Android; the vendor identifier, IDFV, on iOS and macOS). We use this to learn which features are used and to improve the apps. It never includes the content of your recordings, songs, lyrics or notes. See <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a> for how Google handles this data. You can turn it off in the app under Account → Settings → Share usage data; after that, no usage statistics are sent, and the app works the same.</li>
+<li><strong>Crash reports</strong>: we use Firebase Crashlytics to send the error log, a record of what happened in the app before the error, device model, operating system and a random installation ID when the app crashes or hits an error, so we can fix the problem.</li>
 <li><strong>Server logs</strong>: when the app contacts our backend (for example to link Pro to your account, to send or view feedback, or to delete your account), Google Cloud logs the IP address, time, app version, platform and result, so we can investigate problems and prevent abuse.</li>
 <li><strong>App verification</strong>: we use Firebase App Check to confirm that requests to our services come from the genuine app. It sends a device attestation token.</li>
 <li><strong>Remote configuration</strong>: we use Firebase Remote Config to fetch app settings (for example, whether this version is still supported and whether this policy has been updated). It sends the app version, language, country or region, operating system version and a random installation ID.</li>
 </ul>
 
 <h2>7. Ads</h2>
-<p>The free version shows Google AdMob ads. AdMob automatically collects device identifiers (the advertising ID and app set ID on Android; the iOS apps do not ask for tracking permission, so the advertising identifier, IDFA, is not collected and only identifiers limited to the app or to apps by the same developer are used), approximate location estimated from your IP address, your interactions with the app (such as app launches, taps, and ad views and clicks), and diagnostic information (such as crash logs, launch time and energy usage), for advertising, analytics and fraud prevention. Google and its ad partners may use cookies, IP addresses, device identifiers or similar technologies to collect this information, and may show personalized ads under their own policies; see <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a>. You can limit ad tracking, or reset or turn off the advertising ID, in your device's privacy or ad settings. Pro removes the ads.</p>
+<p>The free version on Android and iOS shows Google AdMob ads. AdMob automatically collects device identifiers (the advertising ID and app set ID on Android; the iOS apps do not ask for tracking permission, so the advertising identifier, IDFA, is not collected and only identifiers limited to the app or to apps by the same developer are used), approximate location estimated from your IP address, your interactions with the app (such as app launches, taps, and ad views and clicks), and diagnostic information (such as crash logs, launch time and energy usage), for advertising, analytics and fraud prevention. Google and its ad partners may use cookies, IP addresses, device identifiers or similar technologies to collect this information, and may show personalized ads under their own policies; see <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a>. You can limit ad tracking, or reset or turn off the advertising ID, in your device's privacy or ad settings. Where ad consent is required (such as the EEA and the UK), you can also change or withdraw it under Ad privacy options in the app's settings. Pro removes the ads.</p>
 
 <h2>8. Sharing</h2>
 <p>We do not sell your personal data. The data above is handled only by us and the following services:</p>
@@ -155,9 +155,9 @@
 
 <h2>9. Retention and deletion</h2>
 <ul>
-<li>Your account, purchase records and synced data are kept until you delete your account. When you delete it in the app, your sign-in account, Pro entitlements and purchase records are deleted from the cloud right away, your synced data is permanently deleted from the cloud within 30 days, and synced data on that device is removed as well. If you ask by email, we delete this data from the cloud within 30 days after we confirm it is you. See below for how long backups and the sign-in service keep data. You can delete it in the app under Account → Account info → Delete account, or by emailing us. See <a href="delete-account.html#en" data-page="delete-account.html">Delete your account and data</a>.</li>
+<li>Your account, purchase records and synced data are kept until you delete your account. Synced items you delete in the app are only marked as deleted in the cloud (so that your other devices delete them too); their content is also kept until then. When you delete your account in the app, your sign-in account, Pro entitlements and purchase records are deleted from the cloud right away, your synced data is permanently deleted from the cloud within 30 days, and that app's synced data on that device is removed as well. If you ask by email, we delete this data from the cloud within 30 days after we confirm it is you. See below for how long backups and the sign-in service keep data. You can delete your account in the app under Account → Account info → Delete account, or by emailing us. See <a href="delete-account.html#en" data-page="delete-account.html">Delete your account and data</a>.</li>
 <li>Sing Practice audio files in your Google Drive belong to your Google account. Turning off sync or deleting your account does not delete them; you can delete them yourself in Google Drive.</li>
-<li>Feedback is kept until you delete it under My feedback, and is removed from our database within 180 days after that. When you delete your account, the feedback you sent while signed in is deleted with it, including its screenshots, without waiting 180 days (immediately in the app, or within 30 days after we confirm it is you if you ask by email). Feedback you sent without signing in is not linked to your account and is not deleted with it: delete it under My feedback on the device that sent it. If you have uninstalled the app or changed devices, email us with the app name and roughly when and what you sent, and we will delete it for you.</li>
+<li>Feedback is kept until you delete it under My feedback, and is removed from our database about 180 days after that. When you delete your account, the feedback you sent while signed in is deleted with it, including its screenshots, without waiting 180 days (immediately in the app, or within 30 days after we confirm it is you if you ask by email). Feedback you sent without signing in is not linked to your account and is not deleted with it: delete it under My feedback on the device that sent it. If you have uninstalled the app or changed devices, email us with the app name and roughly when and what you sent, and we will delete it for you.</li>
 <li>To recover from system failures, our cloud data is backed up. After data is deleted from the cloud, it may remain in backups for up to about 12 weeks, after which it is removed automatically as backups rotate. Backups are used only to recover from system failures. Firebase Authentication removes sign-in account data (email, name, profile picture URL, account ID) from its systems and backups within 180 days.</li>
 <li>Usage statistics are kept for at most 2 years. After that they are deleted, or only aggregate numbers without any ID are kept.</li>
 <li>Crash reports are kept by Firebase Crashlytics for 90 days, and server logs for 30 days.</li>
@@ -174,10 +174,10 @@
 <p>For the personal data we hold about you, you can ask to access it, get a copy, correct or complete it, have us stop collecting, processing or using it, and have it deleted.</p>
 <ul>
 <li>Delete your account and synced data: in the app under Account → Account info → Delete account.</li>
-<li>Stop usage statistics: turn off Settings → Share usage data in the app.</li>
-<li>Other requests (for example a copy of your data, or a correction): email us at the address below and we will reply within the time limit set by law. To confirm it is you, we may ask you to write from the email address of your account.</li>
+<li>Stop usage statistics (Tuning Fork, Metronome): turn off Account → Settings → Share usage data in the app.</li>
+<li>Other requests (for example a copy of your data, or a correction): email us at the address below and we will reply within the time limit set by law. To confirm it is you, we may ask you to write from the email address of your account. If you signed in with Apple and chose Hide My Email, tell us the forwarding address Apple gave you (see <a href="delete-account.html#en" data-page="delete-account.html">Delete your account and data</a> for how to find it). We will send a confirmation to that address, and your reply confirms it is you.</li>
 </ul>
-<p>Where the law of your place of residence (for example the EU GDPR) gives you more rights, such as data portability, objecting to or restricting processing, or lodging a complaint with a supervisory authority, you can exercise them in the same way.</p>
+<p>Where the law of your place of residence (for example the EU GDPR) gives you more rights, such as data portability or objecting to or restricting processing, you can exercise them in the same way. You can also lodge a complaint with a supervisory authority as the law allows.</p>
 
 <h2>13. Changes and contact</h2>
 <p>If this policy changes, we will update this page and its effective date, and we will show a notice in the apps for significant changes. If you have any questions, email <a href="mailto:wj.programer@gmail.com">wj.programer@gmail.com</a>.</p>
